@@ -1,0 +1,32 @@
+# Каталоги сборки CMake
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+
+# Скомпилированные файлы
+*.o
+*.obj
+*.exe
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+/sound_processor
+/test_sound_processor
+
+# Локальные настройки и временные файлы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+
+# Созданные при запуске аудиофайлы
+/output/
